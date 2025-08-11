@@ -16,14 +16,5 @@
 3. 在左侧文件列表中点击文件名，展开该文件的工作表列表
 4. 点击工作表名称，在右侧查看工作表内容
 
-## 技术栈
 
-- Luckysheet: 功能强大的在线电子表格组件
-- SheetJS (xlsx): 用于解析Excel文件
-- jQuery: Luckysheet的依赖库
-
-## 注意事项
-
-- 本应用完全在浏览器中运行，不会上传您的Excel文件到任何服务器
-- 大型Excel文件可能需要较长时间加载
-- 支持.xlsx和.xls格式的Excel文件
+![Uploading image.png…]()
